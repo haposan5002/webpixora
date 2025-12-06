@@ -1,0 +1,54 @@
+
+> nextjs_tailwind_shadcn_ts@0.1.0 build
+> next build && cp -r .next/static .next/standalone/.next/ && cp -r public .next/standalone/
+
+   ▲ Next.js 15.3.5
+   - Environments: .env.local, .env
+
+   Creating an optimized production build ...
+Failed to compile.
+
+./src/app/contact/ContactForm.tsx
+Error:   [31mx[0m Expression expected
+     ,-[[36;1;4m/home/z/my-project/src/app/contact/ContactForm.tsx[0m:119:1]
+ [2m116[0m |   const selectedPackageData = packages.find(p => p.id === formData.packageId)
+ [2m117[0m | 
+ [2m118[0m |   return (
+ [2m119[0m |     <>
+     : [35;1m     ^[0m
+ [2m120[0m |       {orderNumber ? (
+ [2m121[0m |         <div className="space-y-6">
+ [2m122[0m |           <div className="text-center space-y-4">
+     `----
+  [31mx[0m An object member cannot be declared optional
+     ,-[[36;1;4m/home/z/my-project/src/app/contact/ContactForm.tsx[0m:120:1]
+ [2m117[0m | 
+ [2m118[0m |   return (
+ [2m119[0m |     <>
+ [2m120[0m |       {orderNumber ? (
+     : [35;1m                   ^[0m
+ [2m121[0m |         <div className="space-y-6">
+ [2m122[0m |           <div className="text-center space-y-4">
+ [2m123[0m |             <div className="mx-auto w-16 h-16 bg-green-100 rounded-full flex items-center justify-center">
+     `----
+  [31mx[0m Unexpected token `(`. Expected ... , *,  (, [, :, , ?, =, an identifier, public, protected, private, readonly, <.
+     ,-[[36;1;4m/home/z/my-project/src/app/contact/ContactForm.tsx[0m:120:1]
+ [2m117[0m | 
+ [2m118[0m |   return (
+ [2m119[0m |     <>
+ [2m120[0m |       {orderNumber ? (
+     : [35;1m                     ^[0m
+ [2m121[0m |         <div className="space-y-6">
+ [2m122[0m |           <div className="text-center space-y-4">
+ [2m123[0m |             <div className="mx-auto w-16 h-16 bg-green-100 rounded-full flex items-center justify-center">
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/contact/ContactForm.tsx
+./src/app/contact/page.tsx
+
+
+> Build failed because of webpack errors
